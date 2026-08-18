@@ -52,7 +52,7 @@ services:
       - ${VSS_APPS_DIR}/services/nvstreamer/configs/notification-config.json:/home/vst/vst_release/configs/notification_config.json
       - ${VSS_APPS_DIR}/services/nvstreamer/configs/vst-storage.json:/home/vst/vst_release/configs/vst_storage.json
       - ${VSS_APPS_DIR}/services/vios/scripts/user_additional_install.sh:/home/vst/vst_release/tools/user_additional_install.sh
-      - ${VSS_DATA_DIR}/videos/${SAMPLE_VIDEO_DATASET}:/home/vst/vst_release/vst_data
+      - ${VSS_DATA_DIR}/videos/${SAMPLE_VIDEO_DATASET}:/home/vst/vst_release/streamer_videos
     deploy:
       restart_policy:
         condition: on-failure
